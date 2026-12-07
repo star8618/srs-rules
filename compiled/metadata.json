@@ -1,26 +1,26 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T05:19:08.013612099Z",
+  "updated_at": "2026-12-07T05:42:51.783257016Z",
   "rule_sets": [
     {
       "name": "中国域名白名单",
       "tag": "chnlist",
       "type": "domain",
       "format": "binary",
-      "file_size": 514828,
+      "file_size": 510901,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist.srs",
       "description": "中国域名白名单（通用，117K+ 条）",
-      "updated_at": "2026-12-06T05:19:07.528634707Z"
+      "updated_at": "2026-12-07T05:42:51.266026002Z"
     },
     {
       "name": "中国域名白名单（合并版）",
       "tag": "chnlist-all",
       "type": "domain",
       "format": "binary",
-      "file_size": 517346,
+      "file_size": 513321,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist-all.srs",
       "description": "合并 chnlist + Apple + Google 中国服务",
-      "updated_at": "2026-12-06T05:19:07.872701282Z"
+      "updated_at": "2026-12-07T05:42:51.615030709Z"
     },
     {
       "name": "GFW 域名列表",
@@ -30,27 +30,27 @@
       "file_size": 32906,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/gfwlist.srs",
       "description": "被 GFW 屏蔽的域名列表（5.9K+ 条）",
-      "updated_at": "2026-12-06T05:19:07.535636621Z"
+      "updated_at": "2026-12-07T05:42:51.272026083Z"
     },
     {
       "name": "中国 IPv4 路由",
       "tag": "chnroute",
       "type": "ip",
       "format": "binary",
-      "file_size": 15372,
+      "file_size": 15384,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute.srs",
       "description": "中国 IPv4 地址段（4.2K+ 条）",
-      "updated_at": "2026-12-06T05:19:07.538637442Z"
+      "updated_at": "2026-12-07T05:42:51.275026123Z"
     },
     {
       "name": "中国 IPv6 路由",
       "tag": "chnroute6",
       "type": "ip",
       "format": "binary",
-      "file_size": 7547,
+      "file_size": 7543,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute6.srs",
       "description": "中国 IPv6 地址段（1.5K+ 条）",
-      "updated_at": "2026-12-06T05:19:07.566645099Z"
+      "updated_at": "2026-12-07T05:42:51.306026542Z"
     }
   ]
 }

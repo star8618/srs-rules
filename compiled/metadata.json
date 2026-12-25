@@ -1,26 +1,26 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-24T04:31:47.488426339Z",
+  "updated_at": "2026-12-25T04:11:21.306705545Z",
   "rule_sets": [
     {
       "name": "中国域名白名单",
       "tag": "chnlist",
       "type": "domain",
       "format": "binary",
-      "file_size": 503317,
+      "file_size": 503009,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist.srs",
       "description": "中国域名白名单（通用，117K+ 条）",
-      "updated_at": "2026-12-24T04:31:46.962140122Z"
+      "updated_at": "2026-12-25T04:11:20.747789339Z"
     },
     {
       "name": "中国域名白名单（合并版）",
       "tag": "chnlist-all",
       "type": "domain",
       "format": "binary",
-      "file_size": 505736,
+      "file_size": 505412,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist-all.srs",
       "description": "合并 chnlist + Apple + Google 中国服务",
-      "updated_at": "2026-12-24T04:31:47.311140692Z"
+      "updated_at": "2026-12-25T04:11:21.132769892Z"
     },
     {
       "name": "GFW 域名列表",
@@ -30,7 +30,7 @@
       "file_size": 32947,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/gfwlist.srs",
       "description": "被 GFW 屏蔽的域名列表（5.9K+ 条）",
-      "updated_at": "2026-12-24T04:31:46.969140133Z"
+      "updated_at": "2026-12-25T04:11:20.755789352Z"
     },
     {
       "name": "中国 IPv4 路由",
@@ -40,17 +40,17 @@
       "file_size": 15305,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute.srs",
       "description": "中国 IPv4 地址段（4.2K+ 条）",
-      "updated_at": "2026-12-24T04:31:46.971140137Z"
+      "updated_at": "2026-12-25T04:11:20.758789357Z"
     },
     {
       "name": "中国 IPv6 路由",
       "tag": "chnroute6",
       "type": "ip",
       "format": "binary",
-      "file_size": 7716,
+      "file_size": 7660,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute6.srs",
       "description": "中国 IPv6 地址段（1.5K+ 条）",
-      "updated_at": "2026-12-24T04:31:47.004140191Z"
+      "updated_at": "2026-12-25T04:11:20.790789411Z"
     }
   ]
 }

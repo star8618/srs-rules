@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-25T04:11:21.306705545Z",
+  "updated_at": "2026-12-26T04:09:21.530576081Z",
   "rule_sets": [
     {
       "name": "中国域名白名单",
@@ -10,7 +10,7 @@
       "file_size": 503009,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist.srs",
       "description": "中国域名白名单（通用，117K+ 条）",
-      "updated_at": "2026-12-25T04:11:20.747789339Z"
+      "updated_at": "2026-12-26T04:09:20.891052095Z"
     },
     {
       "name": "中国域名白名单（合并版）",
@@ -20,17 +20,17 @@
       "file_size": 505412,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist-all.srs",
       "description": "合并 chnlist + Apple + Google 中国服务",
-      "updated_at": "2026-12-25T04:11:21.132769892Z"
+      "updated_at": "2026-12-26T04:09:21.334054535Z"
     },
     {
       "name": "GFW 域名列表",
       "tag": "gfwlist",
       "type": "domain",
       "format": "binary",
-      "file_size": 32947,
+      "file_size": 33016,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/gfwlist.srs",
       "description": "被 GFW 屏蔽的域名列表（5.9K+ 条）",
-      "updated_at": "2026-12-25T04:11:20.755789352Z"
+      "updated_at": "2026-12-26T04:09:20.902052112Z"
     },
     {
       "name": "中国 IPv4 路由",
@@ -40,7 +40,7 @@
       "file_size": 15305,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute.srs",
       "description": "中国 IPv4 地址段（4.2K+ 条）",
-      "updated_at": "2026-12-25T04:11:20.758789357Z"
+      "updated_at": "2026-12-26T04:09:20.90705212Z"
     },
     {
       "name": "中国 IPv6 路由",
@@ -50,7 +50,7 @@
       "file_size": 7660,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute6.srs",
       "description": "中国 IPv6 地址段（1.5K+ 条）",
-      "updated_at": "2026-12-25T04:11:20.790789411Z"
+      "updated_at": "2026-12-26T04:09:20.942052174Z"
     }
   ]
 }

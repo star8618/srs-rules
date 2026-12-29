@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-28T04:16:17.024520908Z",
+  "updated_at": "2026-12-29T05:34:52.321396246Z",
   "rule_sets": [
     {
       "name": "中国域名白名单",
@@ -10,7 +10,7 @@
       "file_size": 503009,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist.srs",
       "description": "中国域名白名单（通用，117K+ 条）",
-      "updated_at": "2026-12-28T04:16:16.403990509Z"
+      "updated_at": "2026-12-29T05:34:51.727512314Z"
     },
     {
       "name": "中国域名白名单（合并版）",
@@ -20,7 +20,7 @@
       "file_size": 505412,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnlist-all.srs",
       "description": "合并 chnlist + Apple + Google 中国服务",
-      "updated_at": "2026-12-28T04:16:16.853991254Z"
+      "updated_at": "2026-12-29T05:34:52.153513195Z"
     },
     {
       "name": "GFW 域名列表",
@@ -30,27 +30,27 @@
       "file_size": 33239,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/gfwlist.srs",
       "description": "被 GFW 屏蔽的域名列表（5.9K+ 条）",
-      "updated_at": "2026-12-28T04:16:16.413990526Z"
+      "updated_at": "2026-12-29T05:34:51.737512335Z"
     },
     {
       "name": "中国 IPv4 路由",
       "tag": "chnroute",
       "type": "ip",
       "format": "binary",
-      "file_size": 15359,
+      "file_size": 15360,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute.srs",
       "description": "中国 IPv4 地址段（4.2K+ 条）",
-      "updated_at": "2026-12-28T04:16:16.417990532Z"
+      "updated_at": "2026-12-29T05:34:51.742512345Z"
     },
     {
       "name": "中国 IPv6 路由",
       "tag": "chnroute6",
       "type": "ip",
       "format": "binary",
-      "file_size": 7919,
+      "file_size": 7701,
       "url": "https://github.com/YOUR_USERNAME/srs-rules/releases/latest/download/chnroute6.srs",
       "description": "中国 IPv6 地址段（1.5K+ 条）",
-      "updated_at": "2026-12-28T04:16:16.454990594Z"
+      "updated_at": "2026-12-29T05:34:51.779512422Z"
     }
   ]
 }
